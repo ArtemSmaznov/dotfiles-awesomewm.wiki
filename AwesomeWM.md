@@ -1,7 +1,7 @@
 ### Config is based on *Floppy* theme from [manilarome](https://github.com/manilarome/the-glorious-dotfiles)
 
 ### Added components:
-https://github.com/echuraev/keyboard_layout
+* Keyboard Layouts by [echuraev](https://github.com/echuraev/keyboard_layout)
 
 ### Dependencies
 
