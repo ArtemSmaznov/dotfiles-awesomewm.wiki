@@ -2,5 +2,5 @@
 sddm-greeter --test-mode --theme /usr/share/sddm/themes/[THEME NAME]
 
 # Themes
-## Sober
+## Sober ([Rokin05](https://github.com/Rokin05/SDDM-Themes))
 ![SDDM Sober Theme](https://github.com/ArtemSmaznov/dotfiles/blob/master/images/sddm-sober.png)
