@@ -8,8 +8,8 @@
 | package  | Description |
 | ----------- | ----------- |
 | [awesome-git](https://aur.archlinux.org/packages/awesome-git/) | development version of AwesomeWM that can be installed from the AUR |
-| [rofi-git](https://aur.archlinux.org/packages/rofi-git/) ||
-| [tryone144's picom](https://aur.archlinux.org/packages/picom-tryone-git/) ||
+| [rofi-git](https://aur.archlinux.org/packages/rofi-git/) | Application launcher |
+| [tryone144's picom](https://aur.archlinux.org/packages/picom-tryone-git/) | Compositor to allow for Blur effects |
 | inter-font ||
 
 #### Additional dependencies:
