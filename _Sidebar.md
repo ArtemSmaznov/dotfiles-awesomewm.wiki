@@ -6,6 +6,6 @@
 * [GIMP](https://github.com/ArtemSmaznov/dotfiles/wiki/GIMP)
 * [AwesomeWM](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM)
 
-#System Themes
+# System Themes
 * [SDDM](https://github.com/ArtemSmaznov/dotfiles/wiki/SDDM)
 * [GRUB]()
