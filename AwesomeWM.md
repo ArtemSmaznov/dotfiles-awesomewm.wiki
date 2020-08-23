@@ -5,25 +5,30 @@
 * Keyboard Layouts by [echuraev](https://github.com/echuraev/keyboard_layout)
 
 ### Dependencies
-* development version of AwesomeWM that can be installed from the AUR - [awesome-git]
-* [rofi-git]
-* [tryone144's picom]
-* [inter-font]
+| package  | Description |
+| ----------- | ----------- |
+| [awesome-git](https://aur.archlinux.org/packages/awesome-git/) | development version of AwesomeWM that can be installed from the AUR |
+| [rofi-git](https://aur.archlinux.org/packages/rofi-git/) ||
+| [tryone144's picom](https://aur.archlinux.org/packages/picom-tryone-git/) ||
+| inter-font ||
 
 #### Additional dependencies:
-* light-git
-* upower
-* alsa-utils, pulseaudio, pulseaudio-alsa
-* maim
-* feh
-* xclip
-* xprop
-* blueman
-* redshift-gtk
-* xfce4-power-manager
-* jq
-* noto-fonts-emoji
-* FantasqueSansMono Nerd Font
-* xdg-user-dirs
+| package  | Description |
+| ----------- | ----------- |
+| papirus-icon-theme | Papirus-Dark icon theme   |        
+| light-git | RandR-based backlight control application |
+| upower | Battery info |
+| alsa-utils, pulseaudio, pulseaudio-alsa | An alternative implementation of Linux sound support |
+| maim | Screenshot tool |
+| feh | Image viewer and wallpaper setter |
+| xclip | Save Screenshots to Clipboard |
+| xprop | Property display for X |
+| blueman | Manages bluetooth |
+| redshift-gtk | Blue light filter |
+| xfce4-power-manager | Power Management |
+| jq | Command-line JSON processor |
+| noto-fonts-emoji | Emoji support for notification center |
+| FantasqueSansMono Nerd Font | Rofi unicode font |
+| xdg-user-dirs | Manage user directories |
 
 ### Setup
