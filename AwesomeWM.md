@@ -1,5 +1,4 @@
-### Config is based on *Floppy* theme from manilarome:
-https://github.com/manilarome/the-glorious-dotfiles
+### Config is based on *Floppy* theme from [manilarome](https://github.com/manilarome/the-glorious-dotfiles)
 
 ### Added components:
 https://github.com/echuraev/keyboard_layout
