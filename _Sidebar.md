@@ -5,7 +5,7 @@
 # Config
 *  [GIMP](https://github.com/ArtemSmaznov/dotfiles/wiki/GIMP)
 *  [AwesomeWM](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM) 
-   *  [Screenshots](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM-Screenshots)
+   *  [Screenshots](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM-Gallery)
 
 # System Themes
 * [SDDM](https://github.com/ArtemSmaznov/dotfiles/wiki/SDDM)
