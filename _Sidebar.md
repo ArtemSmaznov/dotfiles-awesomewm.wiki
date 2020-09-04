@@ -1,12 +1,1 @@
-
-# Home
-* [Bash](https://github.com/ArtemSmaznov/dotfiles/wiki/Bash)
-
-# Config
-*  [GIMP](https://github.com/ArtemSmaznov/dotfiles/wiki/GIMP)
-*  [AwesomeWM](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM) 
-   *  [Gallery](https://github.com/ArtemSmaznov/dotfiles/wiki/AwesomeWM-Gallery)
-
-# System Themes
-* [SDDM](https://github.com/ArtemSmaznov/dotfiles/wiki/SDDM)
-* [GRUB]()
+*  [Gallery](https://github.com/ArtemSmaznov/awesome-config/wiki/AwesomeWM-Gallery)
