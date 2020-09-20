@@ -30,4 +30,15 @@
 | FantasqueSansMono Nerd Font | Rofi unicode font |
 | xdg-user-dirs | Manage user directories |
 
+### My Apps
+| Role | App |
+| ---- | --- |
+| Distro | Arch |
+| Terminal | terminator |
+| Text Editor | xed |
+| Web Browser | chromium |
+| File Manager | dolphin / nemo |
+| Video Player | celluloid |
+| Lockscreen | cinnamon-screensaver |
+
 ### Setup
