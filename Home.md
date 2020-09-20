@@ -20,7 +20,6 @@
 | upower | Battery info |
 | alsa-utils, pulseaudio, pulseaudio-alsa | An alternative implementation of Linux sound support |
 | maim | Screenshot tool |
-| feh | Image viewer and wallpaper setter |
 | xclip | Save Screenshots to Clipboard |
 | xprop | Property display for X |
 | blueman | Manages bluetooth |
