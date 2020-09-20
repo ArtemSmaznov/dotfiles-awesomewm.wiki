@@ -33,7 +33,7 @@
 ### My Apps
 | Role | App |
 | ---- | --- |
-| Distro | Arch |
+| Distro | Arch Linux |
 | Terminal | terminator |
 | Text Editor | xed |
 | Web Browser | chromium |
