@@ -15,6 +15,7 @@
 #### Additional dependencies:
 | package  | Description |
 | ----------- | ----------- |
+| networkmanager | Network manager for controlling wifi |
 | papirus-icon-theme | Papirus-Dark icon theme   |        
 | light-git | RandR-based backlight control application |
 | upower | Battery info |
